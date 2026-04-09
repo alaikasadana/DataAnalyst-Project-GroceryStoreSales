@@ -1,0 +1,601 @@
+sale_id,sale_date,product,category,store_city,quantity,unit_price,payment_mode
+1,2025-01-01,Potato Chips,Snacks,Nagpur,5,20,Cash
+2,2025-01-02,Detergent 1kg,Household,Nagpur,2,130,UPI
+3,2025-01-02,Toor Dal 1kg,Grocery,Nagpur,3,165,UPI
+4,2025-01-03,Detergent 1kg,Household,Indore,2,130,UPI
+5,2025-01-03,Milk 1L,Dairy,Nagpur,3,66,UPI
+6,2025-01-03,Curd 400g,Dairy,Indore,1,35,UPI
+7,2025-01-04,Shampoo 180ml,Personal Care,Indore,2,175,Card
+8,2025-01-04,Curd 400g,Dairy,Indore,3,35,Cash
+9,2025-01-04,Potato Chips,Snacks,Surat,5,20,Cash
+10,2025-01-04,Basmati Rice 5kg,Grocery,Nagpur,2,620,UPI
+11,2025-01-04,Namkeen 400g,Snacks,Indore,1,110,UPI
+12,2025-01-05,Potato Chips,Snacks,Indore,3,20,UPI
+13,2025-01-07,Paneer 200g,Dairy,Nagpur,2,90,UPI
+14,2025-01-07,Namkeen 400g,Snacks,Nagpur,1,110,Card
+15,2025-01-07,Milk 1L,Dairy,Nagpur,1,66,UPI
+16,2025-01-07,Curd 400g,Dairy,Surat,2,35,Cash
+17,2025-01-07,Toor Dal 1kg,Grocery,Surat,1,165,Cash
+18,2025-01-07,Curd 400g,Dairy,Nagpur,4,35,UPI
+19,2025-01-08,Milk 1L,Dairy,Nagpur,5,66,Card
+20,2025-01-08,Milk 1L,Dairy,Indore,3,66,UPI
+21,2025-01-08,Namkeen 400g,Snacks,Nagpur,4,110,Cash
+22,2025-01-08,Milk 1L,Dairy,Nagpur,1,66,UPI
+23,2025-01-08,Curd 400g,Dairy,Nagpur,1,35,Cash
+24,2025-01-09,Dishwash Gel,Household,Indore,3,105,Cash
+25,2025-01-09,Dishwash Gel,Household,Nagpur,3,105,Cash
+26,2025-01-09,Digestive Biscuits,Snacks,Surat,3,45,UPI
+27,2025-01-09,Potato Chips,Snacks,Indore,1,20,UPI
+28,2025-01-09,Milk 1L,Dairy,Surat,1,66,Cash
+29,2025-01-10,Toor Dal 1kg,Grocery,Surat,2,165,Cash
+30,2025-01-10,Dishwash Gel,Household,Surat,1,105,UPI
+31,2025-01-11,Potato Chips,Snacks,Indore,1,20,Cash
+32,2025-01-11,Sunflower Oil 1L,Grocery,Indore,2,145,Card
+33,2025-01-11,Potato Chips,Snacks,Indore,1,20,UPI
+34,2025-01-12,Namkeen 400g,Snacks,Nagpur,4,110,Cash
+35,2025-01-12,Potato Chips,Snacks,Surat,1,20,Card
+36,2025-01-12,Detergent 1kg,Household,Nagpur,2,130,UPI
+37,2025-01-12,Basmati Rice 5kg,Grocery,Indore,5,620,Cash
+38,2025-01-12,Potato Chips,Snacks,Indore,2,20,Card
+39,2025-01-13,Curd 400g,Dairy,Surat,1,35,UPI
+40,2025-01-13,Sunflower Oil 1L,Grocery,Indore,3,145,UPI
+41,2025-01-14,Digestive Biscuits,Snacks,Indore,1,45,UPI
+42,2025-01-15,Toothpaste 150g,Personal Care,Surat,1,98,Card
+43,2025-01-15,Potato Chips,Snacks,Indore,1,20,Cash
+44,2025-01-15,Milk 1L,Dairy,Indore,2,66,UPI
+45,2025-01-16,Shampoo 180ml,Personal Care,Surat,2,175,UPI
+46,2025-01-16,Potato Chips,Snacks,Nagpur,2,20,UPI
+47,2025-01-18,Potato Chips,Snacks,Indore,2,20,Card
+48,2025-01-18,Namkeen 400g,Snacks,Nagpur,2,110,Card
+49,2025-01-19,Toor Dal 1kg,Grocery,Nagpur,5,165,Cash
+50,2025-01-19,Shampoo 180ml,Personal Care,Nagpur,2,175,UPI
+51,2025-01-20,Digestive Biscuits,Snacks,Surat,1,45,UPI
+52,2025-01-20,Namkeen 400g,Snacks,Nagpur,1,110,UPI
+53,2025-01-20,Milk 1L,Dairy,Indore,2,66,UPI
+54,2025-01-20,Shampoo 180ml,Personal Care,Surat,2,175,Card
+55,2025-01-20,Milk 1L,Dairy,Indore,1,66,UPI
+56,2025-01-20,Sunflower Oil 1L,Grocery,Surat,2,145,Cash
+57,2025-01-20,Toothpaste 150g,Personal Care,Indore,1,98,Cash
+58,2025-01-21,Toothpaste 150g,Personal Care,Indore,3,98,UPI
+59,2025-01-21,Toothpaste 150g,Personal Care,Surat,4,98,UPI
+60,2025-01-22,Curd 400g,Dairy,Nagpur,1,35,Cash
+61,2025-01-22,Milk 1L,Dairy,Indore,3,66,UPI
+62,2025-01-22,Basmati Rice 5kg,Grocery,Nagpur,1,620,UPI
+63,2025-01-23,Digestive Biscuits,Snacks,Indore,5,45,UPI
+64,2025-01-24,Digestive Biscuits,Snacks,Nagpur,1,45,UPI
+65,2025-01-24,Shampoo 180ml,Personal Care,Surat,2,175,UPI
+66,2025-01-25,Milk 1L,Dairy,Indore,2,66,Card
+67,2025-01-25,Milk 1L,Dairy,Nagpur,1,66,UPI
+68,2025-01-25,Potato Chips,Snacks,Surat,2,20,UPI
+69,2025-01-25,Shampoo 180ml,Personal Care,Nagpur,1,175,UPI
+70,2025-01-25,Dishwash Gel,Household,Nagpur,2,105,Cash
+71,2025-01-25,Toor Dal 1kg,Grocery,Nagpur,2,165,UPI
+72,2025-01-26,Curd 400g,Dairy,Nagpur,5,35,UPI
+73,2025-01-26,Toothpaste 150g,Personal Care,Nagpur,1,98,Cash
+74,2025-01-27,Curd 400g,Dairy,Nagpur,1,35,UPI
+75,2025-01-27,Potato Chips,Snacks,Nagpur,2,20,Cash
+76,2025-01-27,Basmati Rice 5kg,Grocery,Nagpur,1,620,UPI
+77,2025-01-27,Digestive Biscuits,Snacks,Nagpur,2,45,UPI
+78,2025-01-28,Detergent 1kg,Household,Nagpur,1,130,UPI
+79,2025-01-28,Shampoo 180ml,Personal Care,Nagpur,3,175,UPI
+80,2025-01-28,Toothpaste 150g,Personal Care,Indore,1,98,Cash
+81,2025-01-29,Digestive Biscuits,Snacks,Nagpur,2,45,UPI
+82,2025-01-29,Milk 1L,Dairy,Indore,3,66,UPI
+83,2025-01-29,Namkeen 400g,Snacks,Surat,4,110,UPI
+84,2025-01-30,Milk 1L,Dairy,Nagpur,1,66,Cash
+85,2025-01-30,Shampoo 180ml,Personal Care,Nagpur,2,175,Cash
+86,2025-01-30,Sunflower Oil 1L,Grocery,Nagpur,5,145,UPI
+87,2025-01-30,Shampoo 180ml,Personal Care,Nagpur,1,175,UPI
+88,2025-01-31,Toor Dal 1kg,Grocery,Nagpur,3,165,Cash
+89,2025-02-02,Paneer 200g,Dairy,Indore,3,90,UPI
+90,2025-02-03,Milk 1L,Dairy,Indore,5,66,UPI
+91,2025-02-03,Digestive Biscuits,Snacks,Surat,2,45,Cash
+92,2025-02-04,Toor Dal 1kg,Grocery,Indore,2,165,UPI
+93,2025-02-05,Paneer 200g,Dairy,Indore,2,90,UPI
+94,2025-02-05,Basmati Rice 5kg,Grocery,Surat,1,620,Cash
+95,2025-02-05,Milk 1L,Dairy,Indore,1,66,Card
+96,2025-02-05,Curd 400g,Dairy,Nagpur,2,35,UPI
+97,2025-02-06,Sunflower Oil 1L,Grocery,Nagpur,1,145,UPI
+98,2025-02-07,Potato Chips,Snacks,Nagpur,2,20,Cash
+99,2025-02-07,Paneer 200g,Dairy,Surat,3,90,Cash
+100,2025-02-07,Digestive Biscuits,Snacks,Indore,1,45,UPI
+101,2025-02-07,Digestive Biscuits,Snacks,Nagpur,1,45,UPI
+102,2025-02-07,Curd 400g,Dairy,Surat,3,35,Cash
+103,2025-02-08,Toothpaste 150g,Personal Care,Indore,5,98,UPI
+104,2025-02-08,Potato Chips,Snacks,Indore,1,20,Card
+105,2025-02-08,Shampoo 180ml,Personal Care,Surat,2,175,Card
+106,2025-02-08,Paneer 200g,Dairy,Surat,1,90,Cash
+107,2025-02-09,Potato Chips,Snacks,Nagpur,3,20,Card
+108,2025-02-09,Milk 1L,Dairy,Nagpur,1,66,UPI
+109,2025-02-09,Dishwash Gel,Household,Nagpur,4,105,UPI
+110,2025-02-09,Milk 1L,Dairy,Nagpur,4,66,Cash
+111,2025-02-09,Milk 1L,Dairy,Nagpur,1,66,UPI
+112,2025-02-09,Sunflower Oil 1L,Grocery,Nagpur,2,145,Cash
+113,2025-02-10,Milk 1L,Dairy,Nagpur,1,66,UPI
+114,2025-02-10,Namkeen 400g,Snacks,Indore,1,110,UPI
+115,2025-02-10,Digestive Biscuits,Snacks,Surat,4,45,Cash
+116,2025-02-10,Toor Dal 1kg,Grocery,Indore,3,165,Card
+117,2025-02-10,Paneer 200g,Dairy,Surat,2,90,UPI
+118,2025-02-12,Curd 400g,Dairy,Surat,2,35,UPI
+119,2025-02-12,Digestive Biscuits,Snacks,Indore,4,45,Card
+120,2025-02-12,Curd 400g,Dairy,Indore,1,35,UPI
+121,2025-02-12,Potato Chips,Snacks,Nagpur,2,20,UPI
+122,2025-02-12,Shampoo 180ml,Personal Care,Indore,1,175,Cash
+123,2025-02-13,Digestive Biscuits,Snacks,Nagpur,2,45,UPI
+124,2025-02-13,Paneer 200g,Dairy,Nagpur,1,90,Cash
+125,2025-02-13,Curd 400g,Dairy,Indore,1,35,UPI
+126,2025-02-14,Paneer 200g,Dairy,Indore,2,90,UPI
+127,2025-02-14,Sunflower Oil 1L,Grocery,Indore,1,145,UPI
+128,2025-02-14,Milk 1L,Dairy,Indore,2,66,UPI
+129,2025-02-14,Milk 1L,Dairy,Nagpur,3,66,Card
+130,2025-02-14,Milk 1L,Dairy,Nagpur,2,66,Card
+131,2025-02-14,Milk 1L,Dairy,Nagpur,2,66,UPI
+132,2025-02-15,Potato Chips,Snacks,Nagpur,1,20,UPI
+133,2025-02-15,Dishwash Gel,Household,Indore,1,105,UPI
+134,2025-02-15,Namkeen 400g,Snacks,Nagpur,3,110,Cash
+135,2025-02-15,Namkeen 400g,Snacks,Indore,5,110,UPI
+136,2025-02-15,Namkeen 400g,Snacks,Nagpur,1,110,UPI
+137,2025-02-16,Potato Chips,Snacks,Indore,3,20,Cash
+138,2025-02-16,Detergent 1kg,Household,Nagpur,2,130,UPI
+139,2025-02-16,Digestive Biscuits,Snacks,Indore,3,45,UPI
+140,2025-02-17,Potato Chips,Snacks,Surat,3,20,Cash
+141,2025-02-17,Sunflower Oil 1L,Grocery,Surat,1,145,Card
+142,2025-02-17,Curd 400g,Dairy,Surat,1,35,UPI
+143,2025-02-18,Milk 1L,Dairy,Nagpur,1,66,UPI
+144,2025-02-18,Toor Dal 1kg,Grocery,Surat,1,165,UPI
+145,2025-02-19,Potato Chips,Snacks,Indore,2,20,Card
+146,2025-02-20,Namkeen 400g,Snacks,Nagpur,1,110,Cash
+147,2025-02-20,Milk 1L,Dairy,Nagpur,2,66,Cash
+148,2025-02-20,Namkeen 400g,Snacks,Nagpur,3,110,UPI
+149,2025-02-21,Potato Chips,Snacks,Indore,1,20,Cash
+150,2025-02-21,Toor Dal 1kg,Grocery,Indore,4,165,UPI
+151,2025-02-22,Dishwash Gel,Household,Surat,3,105,Cash
+152,2025-02-22,Curd 400g,Dairy,Indore,1,35,UPI
+153,2025-02-22,Milk 1L,Dairy,Indore,2,66,UPI
+154,2025-02-23,Shampoo 180ml,Personal Care,Nagpur,1,175,Cash
+155,2025-02-23,Toor Dal 1kg,Grocery,Indore,2,165,UPI
+156,2025-02-23,Namkeen 400g,Snacks,Nagpur,1,110,Card
+157,2025-02-24,Milk 1L,Dairy,Indore,2,66,Cash
+158,2025-02-24,Paneer 200g,Dairy,Nagpur,1,90,Cash
+159,2025-02-24,Milk 1L,Dairy,Nagpur,1,66,Cash
+160,2025-02-24,Shampoo 180ml,Personal Care,Surat,5,175,UPI
+161,2025-02-24,Paneer 200g,Dairy,Surat,3,90,UPI
+162,2025-02-25,Dishwash Gel,Household,Indore,2,105,UPI
+163,2025-02-25,Potato Chips,Snacks,Nagpur,3,20,UPI
+164,2025-02-25,Digestive Biscuits,Snacks,Indore,1,45,UPI
+165,2025-02-25,Potato Chips,Snacks,Nagpur,1,20,Cash
+166,2025-02-27,Milk 1L,Dairy,Nagpur,1,66,UPI
+167,2025-02-27,Paneer 200g,Dairy,Nagpur,3,90,UPI
+168,2025-02-27,Detergent 1kg,Household,Nagpur,3,130,Cash
+169,2025-02-28,Milk 1L,Dairy,Surat,3,66,Card
+170,2025-02-28,Dishwash Gel,Household,Nagpur,2,105,UPI
+171,2025-02-28,Namkeen 400g,Snacks,Nagpur,2,110,UPI
+172,2025-02-28,Paneer 200g,Dairy,Nagpur,3,90,Card
+173,2025-02-28,Digestive Biscuits,Snacks,Indore,2,45,UPI
+174,2025-03-01,Paneer 200g,Dairy,Indore,1,90,UPI
+175,2025-03-01,Paneer 200g,Dairy,Indore,2,90,Cash
+176,2025-03-01,Potato Chips,Snacks,Nagpur,4,20,Cash
+177,2025-03-02,Basmati Rice 5kg,Grocery,Nagpur,5,620,Cash
+178,2025-03-02,Curd 400g,Dairy,Indore,1,35,UPI
+179,2025-03-02,Dishwash Gel,Household,Indore,1,105,Cash
+180,2025-03-03,Milk 1L,Dairy,Surat,1,66,UPI
+181,2025-03-03,Namkeen 400g,Snacks,Nagpur,2,110,Cash
+182,2025-03-03,Curd 400g,Dairy,Nagpur,4,35,Cash
+183,2025-03-03,Milk 1L,Dairy,Nagpur,2,66,Card
+184,2025-03-03,Toothpaste 150g,Personal Care,Indore,1,98,Cash
+185,2025-03-04,Basmati Rice 5kg,Grocery,Nagpur,4,620,Cash
+186,2025-03-04,Milk 1L,Dairy,Indore,1,66,UPI
+187,2025-03-04,Dishwash Gel,Household,Nagpur,2,105,Cash
+188,2025-03-05,Milk 1L,Dairy,Nagpur,4,66,UPI
+189,2025-03-05,Shampoo 180ml,Personal Care,Nagpur,4,175,Card
+190,2025-03-06,Potato Chips,Snacks,Nagpur,1,20,Cash
+191,2025-03-06,Shampoo 180ml,Personal Care,Nagpur,1,175,UPI
+192,2025-03-06,Potato Chips,Snacks,Indore,2,20,Cash
+193,2025-03-06,Paneer 200g,Dairy,Nagpur,3,90,Cash
+194,2025-03-06,Namkeen 400g,Snacks,Indore,3,110,UPI
+195,2025-03-07,Basmati Rice 5kg,Grocery,Indore,2,620,Cash
+196,2025-03-07,Curd 400g,Dairy,Indore,1,35,UPI
+197,2025-03-07,Paneer 200g,Dairy,Nagpur,1,90,UPI
+198,2025-03-08,Curd 400g,Dairy,Surat,2,35,Cash
+199,2025-03-08,Toor Dal 1kg,Grocery,Indore,3,165,UPI
+200,2025-03-08,Milk 1L,Dairy,Nagpur,1,66,UPI
+201,2025-03-08,Potato Chips,Snacks,Indore,1,20,UPI
+202,2025-03-08,Paneer 200g,Dairy,Indore,1,90,Card
+203,2025-03-08,Namkeen 400g,Snacks,Surat,1,110,Cash
+204,2025-03-09,Potato Chips,Snacks,Nagpur,1,20,UPI
+205,2025-03-10,Toothpaste 150g,Personal Care,Surat,2,98,Cash
+206,2025-03-10,Namkeen 400g,Snacks,Nagpur,3,110,UPI
+207,2025-03-10,Potato Chips,Snacks,Surat,2,20,UPI
+208,2025-03-10,Milk 1L,Dairy,Surat,1,66,UPI
+209,2025-03-11,Namkeen 400g,Snacks,Nagpur,1,110,Cash
+210,2025-03-11,Milk 1L,Dairy,Nagpur,5,66,UPI
+211,2025-03-12,Sunflower Oil 1L,Grocery,Indore,2,145,Card
+212,2025-03-12,Dishwash Gel,Household,Surat,1,105,Cash
+213,2025-03-12,Potato Chips,Snacks,Nagpur,4,20,Cash
+214,2025-03-12,Namkeen 400g,Snacks,Indore,5,110,Cash
+215,2025-03-12,Potato Chips,Snacks,Indore,2,20,UPI
+216,2025-03-12,Potato Chips,Snacks,Indore,2,20,UPI
+217,2025-03-12,Basmati Rice 5kg,Grocery,Nagpur,1,620,UPI
+218,2025-03-12,Milk 1L,Dairy,Indore,1,66,UPI
+219,2025-03-12,Digestive Biscuits,Snacks,Indore,4,45,UPI
+220,2025-03-12,Potato Chips,Snacks,Nagpur,3,20,UPI
+221,2025-03-13,Toor Dal 1kg,Grocery,Surat,4,165,UPI
+222,2025-03-13,Detergent 1kg,Household,Nagpur,1,130,Cash
+223,2025-03-14,Toor Dal 1kg,Grocery,Indore,1,165,Cash
+224,2025-03-15,Potato Chips,Snacks,Nagpur,2,20,UPI
+225,2025-03-15,Toor Dal 1kg,Grocery,Surat,2,165,UPI
+226,2025-03-15,Digestive Biscuits,Snacks,Indore,2,45,UPI
+227,2025-03-15,Milk 1L,Dairy,Indore,2,66,UPI
+228,2025-03-16,Toor Dal 1kg,Grocery,Nagpur,4,165,UPI
+229,2025-03-16,Basmati Rice 5kg,Grocery,Indore,2,620,UPI
+230,2025-03-16,Toor Dal 1kg,Grocery,Surat,1,165,UPI
+231,2025-03-16,Milk 1L,Dairy,Nagpur,2,66,UPI
+232,2025-03-17,Potato Chips,Snacks,Indore,1,20,Cash
+233,2025-03-18,Curd 400g,Dairy,Nagpur,2,35,Cash
+234,2025-03-18,Detergent 1kg,Household,Nagpur,2,130,Card
+235,2025-03-19,Detergent 1kg,Household,Surat,3,130,Cash
+236,2025-03-19,Namkeen 400g,Snacks,Nagpur,5,110,UPI
+237,2025-03-19,Digestive Biscuits,Snacks,Indore,2,45,UPI
+238,2025-03-20,Shampoo 180ml,Personal Care,Nagpur,1,175,UPI
+239,2025-03-20,Detergent 1kg,Household,Indore,2,130,UPI
+240,2025-03-21,Basmati Rice 5kg,Grocery,Indore,2,620,Cash
+241,2025-03-21,Sunflower Oil 1L,Grocery,Nagpur,3,145,Card
+242,2025-03-22,Paneer 200g,Dairy,Surat,4,90,UPI
+243,2025-03-22,Sunflower Oil 1L,Grocery,Nagpur,1,145,UPI
+244,2025-03-23,Potato Chips,Snacks,Indore,4,20,UPI
+245,2025-03-23,Milk 1L,Dairy,Nagpur,1,66,UPI
+246,2025-03-23,Milk 1L,Dairy,Indore,2,66,UPI
+247,2025-03-23,Milk 1L,Dairy,Nagpur,1,66,Cash
+248,2025-03-23,Sunflower Oil 1L,Grocery,Nagpur,4,145,UPI
+249,2025-03-23,Namkeen 400g,Snacks,Nagpur,2,110,Cash
+250,2025-03-23,Digestive Biscuits,Snacks,Surat,1,45,UPI
+251,2025-03-23,Potato Chips,Snacks,Nagpur,5,20,UPI
+252,2025-03-24,Basmati Rice 5kg,Grocery,Nagpur,1,620,Card
+253,2025-03-24,Curd 400g,Dairy,Indore,1,35,UPI
+254,2025-03-25,Digestive Biscuits,Snacks,Nagpur,2,45,Cash
+255,2025-03-25,Toor Dal 1kg,Grocery,Indore,1,165,UPI
+256,2025-03-25,Paneer 200g,Dairy,Nagpur,1,90,UPI
+257,2025-03-25,Basmati Rice 5kg,Grocery,Surat,4,620,Cash
+258,2025-03-26,Sunflower Oil 1L,Grocery,Nagpur,1,145,Cash
+259,2025-03-26,Milk 1L,Dairy,Nagpur,2,66,Cash
+260,2025-03-26,Curd 400g,Dairy,Nagpur,1,35,Card
+261,2025-03-27,Curd 400g,Dairy,Indore,2,35,Card
+262,2025-03-27,Toothpaste 150g,Personal Care,Indore,1,98,UPI
+263,2025-03-28,Milk 1L,Dairy,Surat,1,66,UPI
+264,2025-03-28,Basmati Rice 5kg,Grocery,Surat,2,620,UPI
+265,2025-03-28,Shampoo 180ml,Personal Care,Nagpur,1,175,UPI
+266,2025-03-29,Sunflower Oil 1L,Grocery,Surat,3,145,Cash
+267,2025-03-29,Sunflower Oil 1L,Grocery,Nagpur,1,145,Cash
+268,2025-03-29,Dishwash Gel,Household,Nagpur,3,105,Cash
+269,2025-03-29,Namkeen 400g,Snacks,Nagpur,3,110,Cash
+270,2025-03-29,Paneer 200g,Dairy,Surat,1,90,UPI
+271,2025-03-29,Toor Dal 1kg,Grocery,Nagpur,2,165,Cash
+272,2025-03-29,Paneer 200g,Dairy,Indore,1,90,UPI
+273,2025-03-29,Paneer 200g,Dairy,Indore,1,90,Cash
+274,2025-03-30,Toothpaste 150g,Personal Care,Surat,1,98,Card
+275,2025-03-30,Curd 400g,Dairy,Nagpur,3,35,UPI
+276,2025-03-30,Sunflower Oil 1L,Grocery,Indore,2,145,UPI
+277,2025-03-30,Detergent 1kg,Household,Surat,2,130,Cash
+278,2025-03-31,Potato Chips,Snacks,Nagpur,1,20,Card
+279,2025-03-31,Sunflower Oil 1L,Grocery,Surat,1,145,UPI
+280,2025-03-31,Sunflower Oil 1L,Grocery,Indore,3,145,Cash
+281,2025-04-01,Curd 400g,Dairy,Nagpur,2,35,Card
+282,2025-04-01,Sunflower Oil 1L,Grocery,Surat,1,145,UPI
+283,2025-04-01,Potato Chips,Snacks,Nagpur,1,20,UPI
+284,2025-04-01,Potato Chips,Snacks,Indore,1,20,UPI
+285,2025-04-01,Basmati Rice 5kg,Grocery,Surat,4,620,Cash
+286,2025-04-01,Shampoo 180ml,Personal Care,Surat,2,175,UPI
+287,2025-04-02,Namkeen 400g,Snacks,Nagpur,4,110,Cash
+288,2025-04-02,Detergent 1kg,Household,Nagpur,1,130,UPI
+289,2025-04-03,Digestive Biscuits,Snacks,Indore,2,45,UPI
+290,2025-04-04,Digestive Biscuits,Snacks,Indore,1,45,UPI
+291,2025-04-05,Toor Dal 1kg,Grocery,Nagpur,4,165,Cash
+292,2025-04-05,Basmati Rice 5kg,Grocery,Indore,1,620,Card
+293,2025-04-06,Sunflower Oil 1L,Grocery,Surat,2,145,Card
+294,2025-04-06,Dishwash Gel,Household,Surat,5,105,UPI
+295,2025-04-06,Digestive Biscuits,Snacks,Indore,3,45,UPI
+296,2025-04-06,Detergent 1kg,Household,Surat,2,130,Cash
+297,2025-04-06,Paneer 200g,Dairy,Surat,1,90,Card
+298,2025-04-07,Namkeen 400g,Snacks,Surat,2,110,Card
+299,2025-04-07,Sunflower Oil 1L,Grocery,Nagpur,1,145,Cash
+300,2025-04-07,Toor Dal 1kg,Grocery,Indore,1,165,UPI
+301,2025-04-07,Milk 1L,Dairy,Indore,1,66,UPI
+302,2025-04-08,Potato Chips,Snacks,Surat,1,20,UPI
+303,2025-04-08,Potato Chips,Snacks,Indore,1,20,Cash
+304,2025-04-08,Curd 400g,Dairy,Indore,2,35,Cash
+305,2025-04-09,Curd 400g,Dairy,Indore,4,35,Cash
+306,2025-04-09,Potato Chips,Snacks,Nagpur,4,20,Cash
+307,2025-04-09,Dishwash Gel,Household,Nagpur,1,105,UPI
+308,2025-04-11,Curd 400g,Dairy,Nagpur,2,35,UPI
+309,2025-04-11,Shampoo 180ml,Personal Care,Nagpur,3,175,UPI
+310,2025-04-12,Sunflower Oil 1L,Grocery,Nagpur,3,145,UPI
+311,2025-04-12,Paneer 200g,Dairy,Nagpur,1,90,UPI
+312,2025-04-12,Potato Chips,Snacks,Indore,1,20,Cash
+313,2025-04-12,Potato Chips,Snacks,Indore,1,20,UPI
+314,2025-04-12,Milk 1L,Dairy,Indore,1,66,UPI
+315,2025-04-13,Paneer 200g,Dairy,Nagpur,1,90,UPI
+316,2025-04-13,Detergent 1kg,Household,Indore,1,130,Cash
+317,2025-04-13,Digestive Biscuits,Snacks,Nagpur,2,45,UPI
+318,2025-04-14,Potato Chips,Snacks,Nagpur,1,20,UPI
+319,2025-04-14,Sunflower Oil 1L,Grocery,Surat,1,145,UPI
+320,2025-04-14,Sunflower Oil 1L,Grocery,Surat,1,145,Cash
+321,2025-04-14,Milk 1L,Dairy,Nagpur,2,66,Cash
+322,2025-04-15,Toor Dal 1kg,Grocery,Indore,1,165,UPI
+323,2025-04-15,Dishwash Gel,Household,Nagpur,2,105,Cash
+324,2025-04-15,Basmati Rice 5kg,Grocery,Indore,4,620,UPI
+325,2025-04-16,Paneer 200g,Dairy,Indore,3,90,UPI
+326,2025-04-17,Sunflower Oil 1L,Grocery,Indore,3,145,UPI
+327,2025-04-17,Digestive Biscuits,Snacks,Surat,5,45,Cash
+328,2025-04-17,Basmati Rice 5kg,Grocery,Indore,4,620,Cash
+329,2025-04-18,Sunflower Oil 1L,Grocery,Nagpur,2,145,UPI
+330,2025-04-18,Sunflower Oil 1L,Grocery,Surat,3,145,Cash
+331,2025-04-18,Milk 1L,Dairy,Nagpur,1,66,Card
+332,2025-04-18,Potato Chips,Snacks,Indore,2,20,UPI
+333,2025-04-18,Shampoo 180ml,Personal Care,Nagpur,4,175,Cash
+334,2025-04-18,Milk 1L,Dairy,Surat,2,66,Cash
+335,2025-04-19,Milk 1L,Dairy,Nagpur,2,66,UPI
+336,2025-04-19,Shampoo 180ml,Personal Care,Nagpur,2,175,Cash
+337,2025-04-20,Namkeen 400g,Snacks,Nagpur,2,110,UPI
+338,2025-04-20,Toor Dal 1kg,Grocery,Indore,1,165,UPI
+339,2025-04-20,Shampoo 180ml,Personal Care,Surat,1,175,UPI
+340,2025-04-21,Shampoo 180ml,Personal Care,Nagpur,1,175,UPI
+341,2025-04-21,Toor Dal 1kg,Grocery,Nagpur,4,165,UPI
+342,2025-04-21,Potato Chips,Snacks,Indore,3,20,UPI
+343,2025-04-21,Milk 1L,Dairy,Nagpur,2,66,UPI
+344,2025-04-21,Milk 1L,Dairy,Indore,1,66,UPI
+345,2025-04-22,Curd 400g,Dairy,Nagpur,1,35,UPI
+346,2025-04-22,Potato Chips,Snacks,Indore,1,20,UPI
+347,2025-04-22,Curd 400g,Dairy,Indore,2,35,Cash
+348,2025-04-22,Potato Chips,Snacks,Indore,1,20,UPI
+349,2025-04-22,Milk 1L,Dairy,Nagpur,1,66,Cash
+350,2025-04-22,Namkeen 400g,Snacks,Nagpur,1,110,Card
+351,2025-04-23,Milk 1L,Dairy,Nagpur,1,66,Cash
+352,2025-04-23,Detergent 1kg,Household,Indore,1,130,Cash
+353,2025-04-24,Potato Chips,Snacks,Nagpur,1,20,UPI
+354,2025-04-24,Milk 1L,Dairy,Nagpur,3,66,Cash
+355,2025-04-25,Toor Dal 1kg,Grocery,Nagpur,1,165,UPI
+356,2025-04-25,Curd 400g,Dairy,Nagpur,1,35,UPI
+357,2025-04-25,Paneer 200g,Dairy,Indore,3,90,Cash
+358,2025-04-25,Potato Chips,Snacks,Nagpur,5,20,UPI
+359,2025-04-26,Curd 400g,Dairy,Nagpur,3,35,Cash
+360,2025-04-26,Basmati Rice 5kg,Grocery,Indore,1,620,Cash
+361,2025-04-26,Shampoo 180ml,Personal Care,Indore,1,175,UPI
+362,2025-04-26,Sunflower Oil 1L,Grocery,Nagpur,1,145,UPI
+363,2025-04-26,Shampoo 180ml,Personal Care,Indore,1,175,Card
+364,2025-04-27,Shampoo 180ml,Personal Care,Surat,2,175,UPI
+365,2025-04-27,Detergent 1kg,Household,Surat,1,130,Cash
+366,2025-04-27,Digestive Biscuits,Snacks,Surat,3,45,Cash
+367,2025-04-28,Toor Dal 1kg,Grocery,Nagpur,2,165,Cash
+368,2025-04-28,Curd 400g,Dairy,Surat,1,35,UPI
+369,2025-04-28,Curd 400g,Dairy,Nagpur,1,35,Card
+370,2025-04-28,Potato Chips,Snacks,Nagpur,2,20,UPI
+371,2025-04-29,Paneer 200g,Dairy,Nagpur,3,90,Cash
+372,2025-04-30,Digestive Biscuits,Snacks,Indore,2,45,UPI
+373,2025-04-30,Milk 1L,Dairy,Indore,1,66,UPI
+374,2025-04-30,Paneer 200g,Dairy,Indore,3,90,UPI
+375,2025-04-30,Potato Chips,Snacks,Nagpur,2,20,UPI
+376,2025-05-01,Curd 400g,Dairy,Surat,2,35,UPI
+377,2025-05-01,Toor Dal 1kg,Grocery,Nagpur,4,165,UPI
+378,2025-05-01,Dishwash Gel,Household,Indore,2,105,UPI
+379,2025-05-01,Digestive Biscuits,Snacks,Surat,1,45,Cash
+380,2025-05-01,Shampoo 180ml,Personal Care,Surat,3,175,Card
+381,2025-05-02,Paneer 200g,Dairy,Indore,1,90,UPI
+382,2025-05-02,Detergent 1kg,Household,Indore,3,130,Cash
+383,2025-05-02,Shampoo 180ml,Personal Care,Nagpur,2,175,Card
+384,2025-05-03,Dishwash Gel,Household,Nagpur,2,105,UPI
+385,2025-05-03,Milk 1L,Dairy,Surat,1,66,UPI
+386,2025-05-04,Curd 400g,Dairy,Indore,1,35,UPI
+387,2025-05-04,Paneer 200g,Dairy,Indore,5,90,UPI
+388,2025-05-04,Potato Chips,Snacks,Indore,1,20,Cash
+389,2025-05-04,Milk 1L,Dairy,Nagpur,1,66,Cash
+390,2025-05-04,Sunflower Oil 1L,Grocery,Surat,2,145,UPI
+391,2025-05-05,Curd 400g,Dairy,Nagpur,4,35,Card
+392,2025-05-05,Potato Chips,Snacks,Nagpur,2,20,UPI
+393,2025-05-05,Paneer 200g,Dairy,Indore,5,90,UPI
+394,2025-05-05,Dishwash Gel,Household,Nagpur,3,105,Cash
+395,2025-05-06,Curd 400g,Dairy,Surat,3,35,UPI
+396,2025-05-06,Milk 1L,Dairy,Indore,3,66,Cash
+397,2025-05-06,Shampoo 180ml,Personal Care,Nagpur,5,175,UPI
+398,2025-05-08,Curd 400g,Dairy,Nagpur,5,35,UPI
+399,2025-05-08,Milk 1L,Dairy,Indore,1,66,UPI
+400,2025-05-08,Milk 1L,Dairy,Nagpur,3,66,UPI
+401,2025-05-09,Detergent 1kg,Household,Nagpur,2,130,UPI
+402,2025-05-09,Dishwash Gel,Household,Nagpur,5,105,UPI
+403,2025-05-09,Digestive Biscuits,Snacks,Nagpur,2,45,UPI
+404,2025-05-09,Milk 1L,Dairy,Surat,2,66,Card
+405,2025-05-09,Digestive Biscuits,Snacks,Nagpur,1,45,UPI
+406,2025-05-10,Milk 1L,Dairy,Surat,3,66,UPI
+407,2025-05-10,Paneer 200g,Dairy,Nagpur,1,90,UPI
+408,2025-05-10,Potato Chips,Snacks,Surat,2,20,Cash
+409,2025-05-10,Curd 400g,Dairy,Nagpur,1,35,Cash
+410,2025-05-10,Paneer 200g,Dairy,Nagpur,2,90,Cash
+411,2025-05-11,Dishwash Gel,Household,Nagpur,5,105,UPI
+412,2025-05-11,Toor Dal 1kg,Grocery,Nagpur,1,165,UPI
+413,2025-05-11,Potato Chips,Snacks,Indore,2,20,Card
+414,2025-05-11,Basmati Rice 5kg,Grocery,Surat,2,620,UPI
+415,2025-05-12,Sunflower Oil 1L,Grocery,Surat,1,145,Cash
+416,2025-05-13,Milk 1L,Dairy,Nagpur,3,66,UPI
+417,2025-05-13,Dishwash Gel,Household,Nagpur,3,105,UPI
+418,2025-05-14,Digestive Biscuits,Snacks,Nagpur,3,45,Cash
+419,2025-05-14,Toothpaste 150g,Personal Care,Nagpur,1,98,UPI
+420,2025-05-15,Basmati Rice 5kg,Grocery,Indore,1,620,Cash
+421,2025-05-15,Digestive Biscuits,Snacks,Nagpur,1,45,Cash
+422,2025-05-15,Curd 400g,Dairy,Nagpur,1,35,UPI
+423,2025-05-16,Curd 400g,Dairy,Nagpur,1,35,UPI
+424,2025-05-16,Digestive Biscuits,Snacks,Indore,1,45,UPI
+425,2025-05-17,Milk 1L,Dairy,Surat,2,66,UPI
+426,2025-05-17,Potato Chips,Snacks,Nagpur,1,20,Cash
+427,2025-05-17,Milk 1L,Dairy,Surat,1,66,UPI
+428,2025-05-17,Paneer 200g,Dairy,Nagpur,1,90,UPI
+429,2025-05-17,Potato Chips,Snacks,Indore,1,20,UPI
+430,2025-05-17,Toor Dal 1kg,Grocery,Surat,2,165,Cash
+431,2025-05-17,Milk 1L,Dairy,Indore,2,66,UPI
+432,2025-05-17,Curd 400g,Dairy,Indore,1,35,UPI
+433,2025-05-18,Curd 400g,Dairy,Indore,2,35,UPI
+434,2025-05-18,Shampoo 180ml,Personal Care,Surat,3,175,UPI
+435,2025-05-18,Digestive Biscuits,Snacks,Surat,2,45,UPI
+436,2025-05-18,Potato Chips,Snacks,Nagpur,4,20,UPI
+437,2025-05-18,Toothpaste 150g,Personal Care,Nagpur,3,98,UPI
+438,2025-05-19,Milk 1L,Dairy,Nagpur,2,66,UPI
+439,2025-05-20,Sunflower Oil 1L,Grocery,Indore,1,145,Card
+440,2025-05-20,Paneer 200g,Dairy,Nagpur,2,90,Cash
+441,2025-05-20,Toor Dal 1kg,Grocery,Nagpur,1,165,Cash
+442,2025-05-20,Potato Chips,Snacks,Surat,5,20,Card
+443,2025-05-20,Potato Chips,Snacks,Indore,1,20,Cash
+444,2025-05-21,Toor Dal 1kg,Grocery,Indore,1,165,UPI
+445,2025-05-21,Digestive Biscuits,Snacks,Surat,1,45,UPI
+446,2025-05-22,Potato Chips,Snacks,Indore,4,20,Cash
+447,2025-05-23,Curd 400g,Dairy,Nagpur,4,35,UPI
+448,2025-05-23,Detergent 1kg,Household,Indore,3,130,UPI
+449,2025-05-24,Toothpaste 150g,Personal Care,Indore,4,98,UPI
+450,2025-05-24,Milk 1L,Dairy,Nagpur,1,66,Card
+451,2025-05-24,Toor Dal 1kg,Grocery,Nagpur,4,165,Cash
+452,2025-05-24,Detergent 1kg,Household,Indore,1,130,UPI
+453,2025-05-24,Toor Dal 1kg,Grocery,Nagpur,1,165,UPI
+454,2025-05-24,Namkeen 400g,Snacks,Surat,4,110,UPI
+455,2025-05-24,Milk 1L,Dairy,Nagpur,3,66,UPI
+456,2025-05-24,Paneer 200g,Dairy,Surat,4,90,UPI
+457,2025-05-25,Potato Chips,Snacks,Surat,4,20,Cash
+458,2025-05-25,Detergent 1kg,Household,Indore,1,130,UPI
+459,2025-05-25,Basmati Rice 5kg,Grocery,Nagpur,2,620,Cash
+460,2025-05-25,Toor Dal 1kg,Grocery,Surat,5,165,Cash
+461,2025-05-25,Digestive Biscuits,Snacks,Nagpur,3,45,UPI
+462,2025-05-25,Paneer 200g,Dairy,Indore,3,90,Card
+463,2025-05-26,Milk 1L,Dairy,Nagpur,1,66,UPI
+464,2025-05-26,Dishwash Gel,Household,Nagpur,5,105,Card
+465,2025-05-26,Milk 1L,Dairy,Surat,2,66,UPI
+466,2025-05-26,Digestive Biscuits,Snacks,Nagpur,1,45,UPI
+467,2025-05-26,Dishwash Gel,Household,Nagpur,2,105,Cash
+468,2025-05-27,Namkeen 400g,Snacks,Surat,4,110,UPI
+469,2025-05-27,Digestive Biscuits,Snacks,Surat,2,45,UPI
+470,2025-05-28,Digestive Biscuits,Snacks,Nagpur,5,45,UPI
+471,2025-05-28,Shampoo 180ml,Personal Care,Nagpur,4,175,UPI
+472,2025-05-29,Milk 1L,Dairy,Indore,2,66,Card
+473,2025-05-29,Potato Chips,Snacks,Indore,5,20,UPI
+474,2025-05-29,Shampoo 180ml,Personal Care,Indore,3,175,Cash
+475,2025-05-29,Toothpaste 150g,Personal Care,Nagpur,1,98,Cash
+476,2025-05-29,Toothpaste 150g,Personal Care,Surat,1,98,UPI
+477,2025-05-30,Toothpaste 150g,Personal Care,Nagpur,1,98,UPI
+478,2025-05-30,Sunflower Oil 1L,Grocery,Indore,2,145,Card
+479,2025-05-30,Paneer 200g,Dairy,Nagpur,3,90,Cash
+480,2025-05-30,Curd 400g,Dairy,Nagpur,1,35,UPI
+481,2025-05-30,Toothpaste 150g,Personal Care,Nagpur,1,98,UPI
+482,2025-05-30,Curd 400g,Dairy,Surat,5,35,UPI
+483,2025-05-30,Milk 1L,Dairy,Indore,3,66,Cash
+484,2025-05-30,Basmati Rice 5kg,Grocery,Nagpur,1,620,Cash
+485,2025-05-31,Milk 1L,Dairy,Indore,5,66,UPI
+486,2025-05-31,Namkeen 400g,Snacks,Indore,2,110,Card
+487,2025-05-31,Basmati Rice 5kg,Grocery,Indore,1,620,UPI
+488,2025-06-01,Toor Dal 1kg,Grocery,Nagpur,1,165,Card
+489,2025-06-01,Milk 1L,Dairy,Nagpur,1,66,UPI
+490,2025-06-01,Potato Chips,Snacks,Indore,3,20,Cash
+491,2025-06-02,Paneer 200g,Dairy,Nagpur,1,90,UPI
+492,2025-06-03,Toothpaste 150g,Personal Care,Nagpur,2,98,Cash
+493,2025-06-03,Milk 1L,Dairy,Indore,2,66,UPI
+494,2025-06-03,Potato Chips,Snacks,Nagpur,2,20,UPI
+495,2025-06-03,Namkeen 400g,Snacks,Surat,2,110,Cash
+496,2025-06-04,Detergent 1kg,Household,Nagpur,1,130,UPI
+497,2025-06-04,Toothpaste 150g,Personal Care,Nagpur,1,98,UPI
+498,2025-06-04,Toor Dal 1kg,Grocery,Indore,1,165,Cash
+499,2025-06-04,Namkeen 400g,Snacks,Nagpur,3,110,UPI
+500,2025-06-04,Digestive Biscuits,Snacks,Nagpur,1,45,UPI
+501,2025-06-05,Curd 400g,Dairy,Nagpur,3,35,Cash
+502,2025-06-05,Basmati Rice 5kg,Grocery,Nagpur,3,620,Cash
+503,2025-06-05,Toor Dal 1kg,Grocery,Nagpur,3,165,Cash
+504,2025-06-05,Namkeen 400g,Snacks,Surat,2,110,Cash
+505,2025-06-05,Sunflower Oil 1L,Grocery,Nagpur,5,145,UPI
+506,2025-06-05,Milk 1L,Dairy,Nagpur,1,66,UPI
+507,2025-06-06,Milk 1L,Dairy,Surat,2,66,Cash
+508,2025-06-06,Namkeen 400g,Snacks,Nagpur,1,110,UPI
+509,2025-06-06,Paneer 200g,Dairy,Indore,1,90,Card
+510,2025-06-07,Sunflower Oil 1L,Grocery,Indore,2,145,Cash
+511,2025-06-07,Paneer 200g,Dairy,Indore,2,90,UPI
+512,2025-06-07,Paneer 200g,Dairy,Surat,2,90,UPI
+513,2025-06-07,Digestive Biscuits,Snacks,Nagpur,1,45,UPI
+514,2025-06-08,Paneer 200g,Dairy,Nagpur,1,90,UPI
+515,2025-06-08,Digestive Biscuits,Snacks,Nagpur,1,45,Cash
+516,2025-06-09,Potato Chips,Snacks,Nagpur,2,20,UPI
+517,2025-06-09,Toothpaste 150g,Personal Care,Nagpur,1,98,UPI
+518,2025-06-09,Namkeen 400g,Snacks,Surat,1,110,UPI
+519,2025-06-09,Curd 400g,Dairy,Nagpur,1,35,Cash
+520,2025-06-09,Curd 400g,Dairy,Indore,1,35,Cash
+521,2025-06-10,Curd 400g,Dairy,Indore,4,35,Cash
+522,2025-06-10,Toothpaste 150g,Personal Care,Nagpur,2,98,Cash
+523,2025-06-10,Toor Dal 1kg,Grocery,Surat,5,165,Cash
+524,2025-06-10,Curd 400g,Dairy,Nagpur,2,35,Cash
+525,2025-06-10,Potato Chips,Snacks,Indore,2,20,UPI
+526,2025-06-11,Curd 400g,Dairy,Nagpur,1,35,UPI
+527,2025-06-12,Potato Chips,Snacks,Nagpur,3,20,UPI
+528,2025-06-13,Curd 400g,Dairy,Indore,2,35,Cash
+529,2025-06-13,Curd 400g,Dairy,Indore,3,35,Cash
+530,2025-06-13,Digestive Biscuits,Snacks,Nagpur,2,45,Cash
+531,2025-06-13,Paneer 200g,Dairy,Nagpur,3,90,Cash
+532,2025-06-14,Potato Chips,Snacks,Indore,2,20,Cash
+533,2025-06-14,Digestive Biscuits,Snacks,Surat,1,45,UPI
+534,2025-06-15,Toor Dal 1kg,Grocery,Indore,1,165,Cash
+535,2025-06-15,Paneer 200g,Dairy,Indore,1,90,UPI
+536,2025-06-15,Detergent 1kg,Household,Nagpur,2,130,Cash
+537,2025-06-16,Dishwash Gel,Household,Indore,2,105,UPI
+538,2025-06-16,Dishwash Gel,Household,Surat,1,105,UPI
+539,2025-06-16,Basmati Rice 5kg,Grocery,Nagpur,1,620,Cash
+540,2025-06-16,Shampoo 180ml,Personal Care,Surat,1,175,UPI
+541,2025-06-16,Detergent 1kg,Household,Indore,2,130,UPI
+542,2025-06-16,Toothpaste 150g,Personal Care,Surat,1,98,Cash
+543,2025-06-17,Digestive Biscuits,Snacks,Indore,2,45,Card
+544,2025-06-17,Digestive Biscuits,Snacks,Surat,3,45,UPI
+545,2025-06-17,Digestive Biscuits,Snacks,Surat,3,45,Cash
+546,2025-06-18,Potato Chips,Snacks,Nagpur,2,20,Card
+547,2025-06-18,Namkeen 400g,Snacks,Nagpur,5,110,Cash
+548,2025-06-18,Potato Chips,Snacks,Surat,3,20,UPI
+549,2025-06-18,Milk 1L,Dairy,Nagpur,3,66,Card
+550,2025-06-18,Sunflower Oil 1L,Grocery,Surat,1,145,UPI
+551,2025-06-18,Toothpaste 150g,Personal Care,Nagpur,2,98,UPI
+552,2025-06-19,Namkeen 400g,Snacks,Indore,1,110,Cash
+553,2025-06-19,Toor Dal 1kg,Grocery,Nagpur,2,165,Cash
+554,2025-06-19,Shampoo 180ml,Personal Care,Nagpur,1,175,UPI
+555,2025-06-19,Milk 1L,Dairy,Nagpur,4,66,UPI
+556,2025-06-20,Potato Chips,Snacks,Surat,1,20,UPI
+557,2025-06-21,Paneer 200g,Dairy,Indore,1,90,UPI
+558,2025-06-21,Milk 1L,Dairy,Indore,1,66,UPI
+559,2025-06-21,Toor Dal 1kg,Grocery,Indore,1,165,UPI
+560,2025-06-22,Sunflower Oil 1L,Grocery,Surat,2,145,UPI
+561,2025-06-22,Sunflower Oil 1L,Grocery,Indore,2,145,Cash
+562,2025-06-22,Sunflower Oil 1L,Grocery,Nagpur,1,145,Card
+563,2025-06-22,Sunflower Oil 1L,Grocery,Nagpur,1,145,UPI
+564,2025-06-22,Shampoo 180ml,Personal Care,Surat,1,175,UPI
+565,2025-06-22,Potato Chips,Snacks,Indore,1,20,UPI
+566,2025-06-22,Toor Dal 1kg,Grocery,Indore,5,165,UPI
+567,2025-06-22,Potato Chips,Snacks,Nagpur,2,20,UPI
+568,2025-06-22,Potato Chips,Snacks,Nagpur,3,20,Cash
+569,2025-06-22,Curd 400g,Dairy,Nagpur,1,35,Cash
+570,2025-06-22,Milk 1L,Dairy,Nagpur,1,66,Cash
+571,2025-06-23,Curd 400g,Dairy,Indore,1,35,UPI
+572,2025-06-23,Toothpaste 150g,Personal Care,Nagpur,3,98,Cash
+573,2025-06-23,Paneer 200g,Dairy,Indore,2,90,Cash
+574,2025-06-24,Potato Chips,Snacks,Nagpur,1,20,UPI
+575,2025-06-24,Detergent 1kg,Household,Indore,2,130,Card
+576,2025-06-24,Milk 1L,Dairy,Surat,2,66,UPI
+577,2025-06-25,Digestive Biscuits,Snacks,Nagpur,3,45,UPI
+578,2025-06-25,Curd 400g,Dairy,Indore,1,35,UPI
+579,2025-06-26,Namkeen 400g,Snacks,Indore,4,110,Card
+580,2025-06-26,Paneer 200g,Dairy,Nagpur,2,90,Card
+581,2025-06-26,Potato Chips,Snacks,Surat,1,20,Cash
+582,2025-06-26,Paneer 200g,Dairy,Nagpur,1,90,UPI
+583,2025-06-26,Toothpaste 150g,Personal Care,Surat,4,98,UPI
+584,2025-06-26,Detergent 1kg,Household,Nagpur,1,130,Cash
+585,2025-06-26,Potato Chips,Snacks,Nagpur,1,20,Cash
+586,2025-06-27,Dishwash Gel,Household,Nagpur,4,105,Cash
+587,2025-06-27,Namkeen 400g,Snacks,Indore,2,110,UPI
+588,2025-06-28,Shampoo 180ml,Personal Care,Indore,1,175,UPI
+589,2025-06-28,Toothpaste 150g,Personal Care,Nagpur,1,98,Cash
+590,2025-06-28,Milk 1L,Dairy,Surat,3,66,UPI
+591,2025-06-28,Dishwash Gel,Household,Indore,1,105,Cash
+592,2025-06-29,Paneer 200g,Dairy,Surat,1,90,Card
+593,2025-06-29,Curd 400g,Dairy,Nagpur,1,35,Card
+594,2025-06-29,Milk 1L,Dairy,Nagpur,5,66,Cash
+595,2025-06-29,Shampoo 180ml,Personal Care,Surat,2,175,UPI
+596,2025-06-30,Paneer 200g,Dairy,Indore,4,90,UPI
+597,2025-06-30,Digestive Biscuits,Snacks,Indore,3,45,Card
+598,2025-06-30,Milk 1L,Dairy,Indore,3,66,UPI
+599,2025-06-30,Paneer 200g,Dairy,Surat,3,90,UPI
+600,2025-06-30,Paneer 200g,Dairy,Nagpur,1,90,UPI
